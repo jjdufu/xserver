@@ -87,12 +87,11 @@ dkms.conf
 *.out
 *.app
 
-# Allow rootfs runtime assets
-!rootfs/**
-
+rootfs/
 .vscode/
 wrapper
 wrapper-rootless
+rootfs/system/bin/linker64
 build/
 android-ndk-r23b/
 
